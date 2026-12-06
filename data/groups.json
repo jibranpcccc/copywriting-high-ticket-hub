@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/Blogging Authority Publishing",
+    "platform": "Reddit",
+    "category": "Publishing",
+    "memberCount": "160,000+ members",
+    "description": "Writing engaging editorial headlines, reader retention techniques, and monetizing blog traffic with digital products.",
+    "joinUrl": "https://www.reddit.com/r/Blogging/",
+    "tags": [
+      "blogging",
+      "retention",
+      "headlines",
+      "products"
+    ],
+    "id": "copywriting-high-ticket-hub-reddit-13",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "title": "r/smallbusiness Value Propositions",
     "platform": "Reddit",
     "category": "Small Business",
@@ -15,7 +34,7 @@
     "id": "copywriting-high-ticket-hub-reddit-12",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -1100,24 +1119,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/Blogging Authority Publishing",
-    "platform": "Reddit",
-    "category": "Publishing",
-    "memberCount": "160,000+ members",
-    "description": "Writing engaging editorial headlines, reader retention techniques, and monetizing blog traffic with digital products.",
-    "joinUrl": "https://www.reddit.com/r/Blogging/",
-    "tags": [
-      "blogging",
-      "retention",
-      "headlines",
-      "products"
-    ],
-    "id": "copywriting-high-ticket-hub-reddit-13",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/selfpublish Non-Fiction Book Copy",
