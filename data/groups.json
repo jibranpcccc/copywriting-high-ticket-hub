@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/selfpublish Non-Fiction Book Copy",
+    "platform": "Reddit",
+    "category": "Book Marketing",
+    "memberCount": "165,000+ members",
+    "description": "Writing Amazon book descriptions, back-cover blurbs, author bios, and launch launch sequences that sell books.",
+    "joinUrl": "https://www.reddit.com/r/selfpublish/",
+    "tags": [
+      "selfpublishing",
+      "amazonbooks",
+      "blurbs",
+      "launches"
+    ],
+    "id": "copywriting-high-ticket-hub-reddit-14",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "title": "r/Blogging Authority Publishing",
     "platform": "Reddit",
     "category": "Publishing",
@@ -15,7 +34,7 @@
     "id": "copywriting-high-ticket-hub-reddit-13",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -1119,24 +1138,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/selfpublish Non-Fiction Book Copy",
-    "platform": "Reddit",
-    "category": "Book Marketing",
-    "memberCount": "165,000+ members",
-    "description": "Writing Amazon book descriptions, back-cover blurbs, author bios, and launch launch sequences that sell books.",
-    "joinUrl": "https://www.reddit.com/r/selfpublish/",
-    "tags": [
-      "selfpublishing",
-      "amazonbooks",
-      "blurbs",
-      "launches"
-    ],
-    "id": "copywriting-high-ticket-hub-reddit-14",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/startups Pitch Decks & Messaging",
