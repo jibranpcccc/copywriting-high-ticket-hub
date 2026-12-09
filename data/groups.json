@@ -1,5 +1,24 @@
 [
   {
+    "title": "Writers Hangout Discord Guild",
+    "platform": "Discord",
+    "category": "Writers Lounge",
+    "memberCount": "55,000+ members",
+    "description": "Real-time voice and text channels for professional writers, daily writing sprints, accountability, and feedback.",
+    "joinUrl": "https://discord.gg/writers",
+    "tags": [
+      "writers",
+      "discord",
+      "sprints",
+      "feedback"
+    ],
+    "id": "copywriting-high-ticket-hub-discord-17",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "title": "r/startups Pitch Decks & Messaging",
     "platform": "Reddit",
     "category": "Startups",
@@ -15,7 +34,7 @@
     "id": "copywriting-high-ticket-hub-reddit-15",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -1157,24 +1176,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Writers Hangout Discord Guild",
-    "platform": "Discord",
-    "category": "Writers Lounge",
-    "memberCount": "55,000+ members",
-    "description": "Real-time voice and text channels for professional writers, daily writing sprints, accountability, and feedback.",
-    "joinUrl": "https://discord.gg/writers",
-    "tags": [
-      "writers",
-      "discord",
-      "sprints",
-      "feedback"
-    ],
-    "id": "copywriting-high-ticket-hub-discord-17",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Marketing Minds Community Discord",
