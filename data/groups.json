@@ -1,5 +1,24 @@
 [
   {
+    "title": "Marketing Minds Community Discord",
+    "platform": "Discord",
+    "category": "Marketing Strategy",
+    "memberCount": "38,000+ members",
+    "description": "Direct response marketers sharing video sales letter (VSL) architectures, advertorial tear-downs, and landing page tests.",
+    "joinUrl": "https://discord.gg/marketing",
+    "tags": [
+      "marketing",
+      "discord",
+      "vsl",
+      "advertorials"
+    ],
+    "id": "copywriting-high-ticket-hub-discord-18",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "title": "Writers Hangout Discord Guild",
     "platform": "Discord",
     "category": "Writers Lounge",
@@ -15,7 +34,7 @@
     "id": "copywriting-high-ticket-hub-discord-17",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -1176,24 +1195,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Marketing Minds Community Discord",
-    "platform": "Discord",
-    "category": "Marketing Strategy",
-    "memberCount": "38,000+ members",
-    "description": "Direct response marketers sharing video sales letter (VSL) architectures, advertorial tear-downs, and landing page tests.",
-    "joinUrl": "https://discord.gg/marketing",
-    "tags": [
-      "marketing",
-      "discord",
-      "vsl",
-      "advertorials"
-    ],
-    "id": "copywriting-high-ticket-hub-discord-18",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Sales & Cold Outreach Discord",
