@@ -1,5 +1,24 @@
 [
   {
+    "title": "Freelance Writers Network Telegram",
+    "platform": "Telegram",
+    "category": "Job Board & Rates",
+    "memberCount": "50,000+ members",
+    "description": "Verified high-paying client job postings, rate benchmarking surveys, and contract negotiation templates.",
+    "joinUrl": "https://t.me/freelancewriters",
+    "tags": [
+      "freelance",
+      "telegram",
+      "jobs",
+      "rates"
+    ],
+    "id": "copywriting-high-ticket-hub-telegram-25",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-29"
+  },
+  {
     "title": "VSL Scripts & Sales Letters Telegram",
     "platform": "Telegram",
     "category": "Video Copy",
@@ -15,7 +34,7 @@
     "id": "copywriting-high-ticket-hub-telegram-24",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-28"
   },
   {
@@ -1309,24 +1328,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Freelance Writers Network Telegram",
-    "platform": "Telegram",
-    "category": "Job Board & Rates",
-    "memberCount": "50,000+ members",
-    "description": "Verified high-paying client job postings, rate benchmarking surveys, and contract negotiation templates.",
-    "joinUrl": "https://t.me/freelancewriters",
-    "tags": [
-      "freelance",
-      "telegram",
-      "jobs",
-      "rates"
-    ],
-    "id": "copywriting-high-ticket-hub-telegram-25",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/SideProject Copy Experiments",
