@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/SideProject Copy Experiments",
+    "platform": "Reddit",
+    "category": "Makers",
+    "memberCount": "280,000+ members",
+    "description": "Makers testing landing page value propositions, headline variations, and pricing tier descriptions.",
+    "joinUrl": "https://www.reddit.com/r/SideProject/",
+    "tags": [
+      "sideproject",
+      "headlines",
+      "pricing",
+      "makers"
+    ],
+    "id": "copywriting-high-ticket-hub-reddit-26",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "title": "Freelance Writers Network Telegram",
     "platform": "Telegram",
     "category": "Job Board & Rates",
@@ -15,7 +34,7 @@
     "id": "copywriting-high-ticket-hub-telegram-25",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -1328,24 +1347,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/SideProject Copy Experiments",
-    "platform": "Reddit",
-    "category": "Makers",
-    "memberCount": "280,000+ members",
-    "description": "Makers testing landing page value propositions, headline variations, and pricing tier descriptions.",
-    "joinUrl": "https://www.reddit.com/r/SideProject/",
-    "tags": [
-      "sideproject",
-      "headlines",
-      "pricing",
-      "makers"
-    ],
-    "id": "copywriting-high-ticket-hub-reddit-26",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/WorkOnline Remote Copywriters",
