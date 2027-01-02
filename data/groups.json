@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/WorkOnline Remote Copywriters",
+    "platform": "Reddit",
+    "category": "Remote Work",
+    "memberCount": "580,000+ members",
+    "description": "Discussions on remote writing contracts, international wire payments, and client management platforms.",
+    "joinUrl": "https://www.reddit.com/r/WorkOnline/",
+    "tags": [
+      "workonline",
+      "remote",
+      "writing",
+      "reddit"
+    ],
+    "id": "copywriting-high-ticket-hub-reddit-27",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "title": "r/SideProject Copy Experiments",
     "platform": "Reddit",
     "category": "Makers",
@@ -15,7 +34,7 @@
     "id": "copywriting-high-ticket-hub-reddit-26",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1347,24 +1366,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/WorkOnline Remote Copywriters",
-    "platform": "Reddit",
-    "category": "Remote Work",
-    "memberCount": "580,000+ members",
-    "description": "Discussions on remote writing contracts, international wire payments, and client management platforms.",
-    "joinUrl": "https://www.reddit.com/r/WorkOnline/",
-    "tags": [
-      "workonline",
-      "remote",
-      "writing",
-      "reddit"
-    ],
-    "id": "copywriting-high-ticket-hub-reddit-27",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/forhire Freelance Creative Services",
